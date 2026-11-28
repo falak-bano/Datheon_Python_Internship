@@ -73,4 +73,4 @@ built-in word list, so the game always works.
 
 ## Author
 
-Falak Bano | [LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/<aapka-username>)
+Falak Bano | [LinkedIn]:https://linkedin.com/falak-bano) | [GitHub].(https://github.com/falak-bano).
